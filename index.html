@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos de Electrotecnia</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #add8e6; /* Azul claro para el fondo */
+            color: #333;
+        }
+
+        header {
+            background-color: #004d99; /* Azul oscuro para la cabecera */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 5px solid #003366;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            background-color: #003366;
+            overflow: hidden;
+            border-bottom: 3px solid #002244;
+        }
+
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #001a33;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        .section {
+            background-color: #fff;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #004d99;
+            border-bottom: 2px solid #add8e6;
+            padding-bottom: 10px;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* Relación de aspecto 16:9 */
+            height: 0;
+            overflow: hidden;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        #evaluacion iframe {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fundamentos de Electrotecnia</h1>
+    </header>
+
+    <nav>
+        <a href="#historia">Historia y Científicos</a>
+        <a href="#magnitudes">Magnitudes Eléctricas</a>
+        <a href="#instrumentos">Instrumentos de Medición</a>
+        <a href="#multimetro">Uso del Multímetro</a>
+        <a href="#evaluacion">Evaluación</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="historia" class="section">
+            <h2>1. Historia y Científicos Colaboradores 📜</h2>
+            <p>Este módulo explora la evolución del conocimiento eléctrico, desde los primeros descubrimientos hasta los grandes debates que formaron la base de la electrotecnia moderna. Conoce a los pioneros que, con su curiosidad y experimentos, cambiaron la forma en que entendemos la energía.</p>
+            <ul>
+                <li><strong>Tales de Mileto:</strong> Descubrió la electricidad estática al frotar ámbar.</li>
+                <li><strong>Benjamin Franklin:</strong> Con su famoso experimento del cometa, demostró que el rayo es un fenómeno eléctrico.</li>
+                <li><strong>Alessandro Volta:</strong> Inventó la primera batería, la "pila voltaica", una fuente de energía eléctrica constante.</li>
+                <li><strong>Georg Simon Ohm:</strong> Formuló la Ley de Ohm, una de las bases más importantes de los circuitos eléctricos.</li>
+                <li><strong>Michael Faraday:</strong> Descubrió la inducción electromagnética, que es el principio detrás de los motores y generadores.</li>
+            </ul>
+            <div class="image-container">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhitiFz-LI9kBSmnpdTCydhAQHM8MorTGCy-XlCz7lstAye3XL06S8pe4ok2TsBNFMh3krl81SEOYAYac4xsEIzjsPjU8fDtZwkE9kY4z2ld_Z2PNwjdeHDpp6uqqlaFxjQDsSr5FQcoVc/w1200-h630-p-k-no-nu/historia+de+la+electricidad.png" alt="Cronología de la historia de la electricidad">
+            </div>
+            <div class="video-container">
+                <iframe width="914" height="514" src="https://www.youtube.com/embed/wOnSyHRQT-o" title="Que es la electricidad y su historia" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section id="magnitudes" class="section">
+            <h2>2. Magnitudes Eléctricas ⚡️</h2>
+            <p>Para entender los circuitos, es fundamental conocer las magnitudes que los rigen. Piensa en ellas como el "idioma" de la electricidad.</p>
+            <ul>
+                <li><strong>Voltaje (V):</strong> La "fuerza" o "presión" que impulsa a los electrones. Se mide en voltios (V).</li>
+                <li><strong>Corriente (I):</strong> El "flujo" o "caudal" de electrones. Se mide en amperios (A).</li>
+                <li><strong>Resistencia (R):</strong> La "oposición" al flujo de la corriente. Se mide en ohmios (Ω).</li>
+                <li><strong>Potencia (P):</strong> La rapidez con que se consume o produce energía. Se introduce la fórmula $P = V \times I$.</li>
+            </ul>
+            <div class="image-container">
+                
+            </div>
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/nF_f75vE1oM" title="Explicación de la Ley de Ohm con analogía del agua" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section id="instrumentos" class="section">
+            <h2>3. Instrumentos de Medición 🧰</h2>
+            <p>Estos son los equipos esenciales para diagnosticar y trabajar con circuitos eléctricos de manera segura.</p>
+            <ul>
+                <li><strong>Voltímetro:</strong> Mide el voltaje. Se conecta en <strong>paralelo</strong>.</li>
+                <li><strong>Amperímetro:</strong> Mide la corriente. Se conecta en <strong>serie</strong>.</li>
+                <li><strong>Óhmetro:</strong> Mide la resistencia de un componente.</li>
+                <li><strong>Multímetro (o Polímetro):</strong> El instrumento más versátil, que combina las funciones de voltímetro, amperímetro y óhmetro en uno solo.</li>
+            </ul>
+            <div class="image-container">
+                
+
+[Image of a digital multimeter]
+
+            </div>
+        </section>
+
+        <section id="multimetro" class="section">
+            <h2>4. Práctica de Uso del Multímetro 🎓</h2>
+            <p>Aprende a usar el multímetro, una herramienta indispensable para cualquier electricista o técnico.</p>
+            <ol>
+                <li><strong>Conocer las partes:</strong> Identifica el selector, las puntas de prueba y los terminales.</li>
+                <li><strong>Medir Voltaje:</strong> Selecciona el modo "V" y conecta las puntas en paralelo con la fuente o el componente.</li>
+                <li><strong>Medir Resistencia:</strong> Selecciona el modo "Ω", asegúrate de que el circuito esté sin energía y conecta las puntas a los extremos del componente.</li>
+            </ol>
+            <div class="image-container">
+                
+
+[Image of measuring voltage with a multimeter]
+
+            </div>
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/2_YJ4lVq3bI" title="Tutorial de uso del multímetro para principiantes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+        
+        <section id="evaluacion" class="section">
+            <h2>Evaluación 📝</h2>
+            <p>Una vez que hayas revisado todo el contenido, utiliza el siguiente formulario para evaluar tus conocimientos. ¡Mucha suerte!</p>
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfdqN3jd2nmU9q-_QHveDmZUiOaR7tRYSFzccJ0w_J92er6Yg/viewform?embedded=true" width="640" height="2252" frameborder="0" marginheight="0" marginwidth="0">Cargando…</iframe>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2025 Electrotecnia. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
